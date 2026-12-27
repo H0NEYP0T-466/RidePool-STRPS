@@ -1,4 +1,6 @@
-# RidePool-STRPS
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="RidePool-STRPS — Ride matching • Live route tracking">
+</h1>
 
 > **Smart Transportation & Ride-Pooling System (STRPS)** — A comprehensive platform enabling efficient ride-sharing through real-time matching, live GPS tracking, and multi-role management.
 
