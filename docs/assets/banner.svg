@@ -1,27 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">RidePool-STRPS</title><desc id="desc">A cyan-blue car glides along a shared road amid a dark stylized cityscape with pickup map pins.</desc>
-<defs>
-<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0f0f1a"/><stop offset="1" stop-color="#242947"/></linearGradient>
-<linearGradient id="body" x2="0" y2="1"><stop stop-color="#a6f4ff"/><stop offset=".24" stop-color="#28bfe8"/><stop offset=".7" stop-color="#007eb2"/><stop offset="1" stop-color="#145978"/></linearGradient>
-<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#8cc1e8"/><stop offset="1" stop-color="#17354d"/></linearGradient>
-<linearGradient id="veil"><stop stop-color="#0f0f1a" stop-opacity=".96"/><stop offset=".73" stop-color="#0f0f1a" stop-opacity=".92"/><stop offset="1" stop-color="#0f0f1a" stop-opacity="0"/></linearGradient><clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
-</defs><g clip-path="url(#frame)"><rect width="1200" height="300" fill="url(#sky)"/>
-<path d="M0 161H48V113H98V147H126V97H185V165H217V128H272V164H319V93H368V154H423V113H475V178H527V128H591V158H646V103H702V160H749V124H798V168H847V107H914V167H963V89H1018V130H1069V107H1102V161H1141V119H1200V240H0Z" fill="#232e49"/>
-<path d="M0 208H560V202H735L870 180H1200V300H0Z" fill="#121825"/>
-<path d="M0 238H742L881 206H1200M0 280H728L883 245H1200" stroke="#41526e" stroke-width="2" fill="none"/>
-<path d="M0 258H734L883 225H1200" stroke="#8b98b0" stroke-width="2.5" stroke-dasharray="28 20" fill="none"/>
-<g fill="#374560" opacity=".65"><path d="M132 108H143V118H132ZM151 108H162V118H151ZM326 106H337V117H326ZM346 106H357V117H346ZM656 115H666V126H656ZM676 115H686V126H676ZM972 102H985V115H972ZM994 102H1007V115H994ZM1078 119H1091V132H1078Z"/></g>
-<g transform="translate(813 211)"><ellipse cx="0" cy="31" rx="230" ry="17" fill="#070d17" opacity=".7"/>
-<path d="M-209 4Q-190-19-156-22L-99-75Q-86-89-62-89H38Q69-89 94-61L139-31 190-19Q211-12 217 11V34H-221V17Z" fill="url(#body)" stroke="#59d6ff" stroke-width="2"/>
-<path d="M-140-26-83-73Q-72-82-54-82H-21V-27Z" fill="url(#glass)"/><path d="M-10-82H33Q58-82 80-60L123-28H-10Z" fill="url(#glass)"/>
-<path d="M-160-12H132M-11-26V20M128-27L140 20" fill="none" stroke="#034a77" stroke-width="2.4"/>
-<path d="M-203 3H-173" stroke="#f3d9b0" stroke-width="7" stroke-linecap="round"/><path d="M191-2H207" stroke="#acf8ff" stroke-width="8" stroke-linecap="round"/>
-<path d="M-9-12H20M-111-12H-90" stroke="#156087" stroke-width="4" stroke-linecap="round"/>
-<circle cx="-128" cy="34" r="34" fill="#07101a" stroke="#283849" stroke-width="3"/><circle cx="132" cy="34" r="34" fill="#07101a" stroke="#283849" stroke-width="3"/><g fill="#c1d4e6"><circle cx="-128" cy="34" r="21"/><circle cx="132" cy="34" r="21"/></g><g fill="#405168"><path d="M-128 16-120 29-108 28-117 40-114 53-128 45-142 53-139 40-148 28-136 29Z"/><path d="M132 16 140 29 152 28 143 40 146 53 132 45 118 53 121 40 112 28 124 29Z"/></g></g>
-<g transform="translate(1030 74)"><path d="M0 0a21 21 0 1 1 42 0C42 15 21 40 21 40S0 15 0 0Z" fill="#00d4ff"/><circle cx="21" cy="0" r="8" fill="#14263e"/></g>
-<g transform="translate(700 48)"><path d="M0 0a15 15 0 0 1 30 0C30 12 15 29 15 29S0 12 0 0Z" fill="#92c3da"/><circle cx="15" cy="0" r="5" fill="#14263e"/></g>
-<path d="M715 77Q821 15 1051 114" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="5 8" fill="none" opacity=".55"/>
-<rect width="650" height="211" fill="url(#veil)"/>
-<text x="46" y="123" font-family="Arial,Helvetica,sans-serif" font-size="63" font-weight="bold" letter-spacing="-2.8" fill="#f3f8ff">RidePool<tspan fill="#00d4ff">-STRPS</tspan></text>
-<text x="49" y="169" font-family="sans-serif" font-size="25" fill="#c8e2f3">Different journeys. One shared ride.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>RidePool-STRPS</title><desc>Two riders join the same route to a shared destination.</desc>
+<path fill="#f6faf4" d="M0 0h1200v300H0z"/>
+<path fill="#d1e8d9" d="M670 0h530v300H590z"/>
+<path stroke="white" stroke-width="18" fill="none" d="M770 0v300M936 0v300M1095 0v300M650 76h550M620 157h580M605 243h595M670-20l-88 340"/>
+<path fill="none" stroke="#16685a" stroke-width="12" stroke-linejoin="round" d="M707 243h63v-86h166V76h159"/>
+<g fill="#ffd15d" stroke="#164b46" stroke-width="6"><circle cx="707" cy="243" r="17"/><circle cx="856" cy="157" r="17"/></g>
+<path fill="#e44f37" d="M1095 81q-60-60 0-66 60 6 0 66"/>
+<circle cx="1095" cy="41" r="10" fill="white"/>
+<path fill="#183838" d="M993 55l51 21-51 21 9-21z"/>
+<g font-family="Arial,sans-serif" fill="#143c35">
+<text x="37" y="144" font-size="74" font-weight="bold" letter-spacing="-3">RidePool-STRPS</text>
+<text x="41" y="202" font-size="32">Ride matching and live tracking</text>
 </g></svg>
